@@ -67,7 +67,12 @@
       Alojada en assets/fonts/: la política de seguridad del sitio solo
       admite recursos propios ('self'). Licencia SIL OFL en OFL.txt.
    --------------------------------------------------------------------- */
-
+@font-face {
+  font-family: "Lora";
+  src: url("../fonts/lora-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
 
 /* ---------------------------------------------------------------------
    3. Base del documento
