@@ -216,7 +216,33 @@ nav a[aria-current="page"] {
       El main se centra con un ancho máximo (estrategia híbrida). En la
       portada, que tiene <aside>, desde 64em el lateral va a la derecha.
    --------------------------------------------------------------------- */
+/* Contenedor principal centrado */
+main {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: var(--e2);
+}
 
+/* Distribución de la portada con Grid */
+@media (min-width: 64em) {
+  main:has(> aside) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr);
+    gap: var(--e3);
+    align-items: start;
+  }
+
+  main:has(> aside) > section {
+    grid-column: 1;
+  }
+
+  main:has(> aside) > aside {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    position: sticky;
+    top: var(--e2);
+  }
+}
 
 /* ---------------------------------------------------------------------
    8. Contenido: secciones, listas, cita y lateral
