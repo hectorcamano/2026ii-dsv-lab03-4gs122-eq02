@@ -140,7 +140,43 @@ h2 {
       Flexbox con wrap: en el teléfono, logotipo y título en una línea y
       los datos del equipo debajo; en pantallas anchas, todo en fila.
    --------------------------------------------------------------------- */
+/* Distribución flexible de la cabecera */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--e2);
+}
 
+/* Logotipo */
+header > img {
+  flex: 0 0 48px;
+}
+
+/* Título y descripción del servicio */
+header > hgroup {
+  flex: 1 1 12rem;
+  margin: 0;
+}
+
+header > hgroup h1,
+header > hgroup p {
+  margin: 0;
+}
+
+/* Datos de los integrantes */
+header > p {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+/* En pantallas anchas, todos los elementos quedan en una fila */
+@media (min-width: 64em) {
+  header > p {
+    flex: 0 1 auto;
+    margin-left: auto;
+  }
+}
 
 /* ---------------------------------------------------------------------
    6. Menú del sitio
