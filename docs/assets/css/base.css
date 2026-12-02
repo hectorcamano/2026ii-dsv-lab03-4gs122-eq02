@@ -327,4 +327,16 @@ footer a[href="#inicio"] {
 /* ---------------------------------------------------------------------
    10. Preferencias del usuario
    --------------------------------------------------------------------- */
+/* Desplazamiento suave cuando el usuario lo permite */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 
+/* Respetar la preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
