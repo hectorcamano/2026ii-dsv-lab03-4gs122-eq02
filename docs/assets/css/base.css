@@ -183,7 +183,33 @@ header > p {
       Las opciones en fila con gap; la página actual se marca con
       aria-current="page", que además la anuncia el lector de pantalla.
    --------------------------------------------------------------------- */
+/* Distribución del menú */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
+/* Enlaces del menú */
+nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: var(--e1) var(--e2);
+  color: var(--tinta);
+  text-decoration: none;
+  border-radius: var(--radio);
+}
+
+/* Identificación de la página actual */
+nav a[aria-current="page"] {
+  background-color: var(--primario);
+  color: var(--superficie);
+  font-weight: 700;
+}
 
 /* ---------------------------------------------------------------------
    7. Distribución general con Grid
