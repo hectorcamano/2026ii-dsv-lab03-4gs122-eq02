@@ -77,7 +77,36 @@
 /* ---------------------------------------------------------------------
    3. Base del documento
    --------------------------------------------------------------------- */
+/* Modelo de caja consistente */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
+/* Estilos generales del documento */
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--tinta);
+  font-family: var(--fuente-base);
+  line-height: 1.6;
+}
+
+/* Tipografía de los encabezados */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--fuente-titulos);
+}
+
+/* Tamaño fluido para los títulos de sección */
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
 
 /* ---------------------------------------------------------------------
    4. Enlace para saltar al contenido y foco visible
