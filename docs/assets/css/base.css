@@ -22,7 +22,45 @@
       cambiarlo aquí. Contrastes medidos sobre --fondo (WCAG AA ≥ 4.5:1):
       --tinta 13.3:1 · --primario 7.6:1 · --texto-suave 5.9:1.
    --------------------------------------------------------------------- */
+:root {
+  /* Colores del modo claro */
+  --fondo: #FAF7F0;
+  --superficie: #FFFFFF;
+  --tinta: #1F2A44;
+  --texto-suave: #5B6070;
+  --primario: #8C2F39;
+  --acento: #C9A227;
+  --error: #B42318;
+  --fila: #F5F1E8;
 
+  /* Tipografías */
+  --fuente-base: Arial, Helvetica, sans-serif;
+  --fuente-titulos: "Lora", Georgia, serif;
+
+  /* Espaciado */
+  --e1: 0.5rem;
+  --e2: 1rem;
+  --e3: 1.5rem;
+  --e4: 2rem;
+  --e5: 3rem;
+
+  /* Bordes */
+  --radio: 0.5rem;
+  --radio-grande: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #171C27;
+    --superficie: #222A3A;
+    --tinta: #E8E6E1;
+    --texto-suave: #AAB0BD;
+    --primario: #F0A7AE;
+    --acento: #C9A227;
+    --error: #FF8A80;
+    --fila: #293347;
+  }
+}
 
 /* ---------------------------------------------------------------------
    2. Fuente de los títulos
