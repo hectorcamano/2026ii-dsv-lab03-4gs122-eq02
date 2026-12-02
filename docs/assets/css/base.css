@@ -247,7 +247,59 @@ main {
 /* ---------------------------------------------------------------------
    8. Contenido: secciones, listas, cita y lateral
    --------------------------------------------------------------------- */
+/* Separación entre las secciones del contenido */
+main > section {
+  margin-block: var(--e4);
+}
 
+/* Longitud de línea cómoda para la lectura */
+main p,
+main li,
+main blockquote {
+  max-width: 65ch;
+}
+
+/* Espaciado de las listas */
+main ul,
+main ol {
+  padding-inline-start: var(--e3);
+}
+
+main li {
+  margin-block: var(--e1);
+}
+
+/* Presentación de las citas */
+blockquote {
+  margin-inline: 0;
+  padding: var(--e2);
+  border-inline-start: 4px solid var(--acento);
+  background-color: var(--superficie);
+  border-radius: var(--radio);
+}
+
+/* Definiciones y abreviaturas */
+dfn {
+  font-weight: 700;
+}
+
+abbr[title] {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+  cursor: help;
+}
+
+/* Lateral como tarjeta */
+main > aside {
+  padding: var(--e3);
+  background-color: var(--superficie);
+  border: 1px solid var(--texto-suave);
+  border-radius: var(--radio-grande);
+}
+
+main > aside h2 {
+  margin-top: 0;
+}
 
 /* ---------------------------------------------------------------------
    9. Pie
