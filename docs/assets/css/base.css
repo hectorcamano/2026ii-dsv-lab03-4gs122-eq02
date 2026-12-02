@@ -111,7 +111,29 @@ h2 {
 /* ---------------------------------------------------------------------
    4. Enlace para saltar al contenido y foco visible
    --------------------------------------------------------------------- */
+/* Enlace para saltar al contenido */
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: var(--e2);
+  background-color: var(--primario);
+  color: var(--superficie);
+  text-decoration: none;
+  transform: translateY(-120%);
+}
 
+/* Mostrar el enlace cuando recibe el foco */
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Indicador de foco visible para navegación por teclado */
+:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 3px;
+}
 
 /* ---------------------------------------------------------------------
    5. Cabecera
