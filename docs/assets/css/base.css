@@ -304,7 +304,25 @@ main > aside h2 {
 /* ---------------------------------------------------------------------
    9. Pie
    --------------------------------------------------------------------- */
+/* Presentación del pie de página */
+footer {
+  padding: var(--e3);
+  background-color: var(--tinta);
+  color: var(--superficie);
+}
 
+/* Enlaces del pie */
+footer a {
+  color: inherit;
+}
+
+/* Enlace para volver al inicio */
+footer a[href="#inicio"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding-inline: var(--e1);
+}
 
 /* ---------------------------------------------------------------------
    10. Preferencias del usuario
