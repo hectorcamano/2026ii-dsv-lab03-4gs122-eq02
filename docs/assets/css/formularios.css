@@ -87,7 +87,40 @@ form textarea { min-height: 6rem; }
       sin redibujar los controles. El e.1 deshabilitado se ve tachado y
       su explicación (aria-describedby) sigue a la vista.
    --------------------------------------------------------------------- */
+form > fieldset > fieldset {
+   display: grid;
+   grid-template-columns: auto minmax(0, 1fr);   /* botón | etiqueta */
+   align-items: center;
+   gap: var(--e1) var(--e2);
+   min-width: 0;
+   margin: 0;
+   padding: var(--e2) var(--e3);
+   border: 1px dashed var(--texto-suave);
+   border-radius: var(--radio);
+}
 
+form input[type="radio"] {
+   width: 1.5rem;                    
+   height: 1.5rem;
+   margin: 0;
+   accent-color: var(--primario);
+}
+
+form input[type="radio"]:disabled + label {
+   color: var(--texto-suave);
+   text-decoration: line-through;
+}
+
+form > fieldset > fieldset p[id^="ayuda"] {
+   grid-column: 1 / -1;
+}
+
+@media (width >= 48em) {
+   form > fieldset > fieldset {
+      grid-template-columns: repeat(3, auto auto);   /* tres en fila */
+      justify-content: start;
+   }
+}
 
 /* ---------------------------------------------------------------------
    5. Casillas de las condiciones
