@@ -127,7 +127,30 @@ form > fieldset > fieldset p[id^="ayuda"] {
       La casilla y su etiqueta, lado a lado aunque el texto ocupe varias
       líneas.
    --------------------------------------------------------------------- */
+form > fieldset > p:has(> input[type="checkbox"]) {
+   display: flex;
+   flex-wrap: wrap;                  
+   align-items: flex-start;
+   gap: var(--e1) var(--e2);
+}
 
+form input[type="checkbox"] {
+   width: 1.5rem;                    
+   height: 1.5rem;
+   margin: 0;
+   flex-shrink: 0;                  
+   accent-color: var(--primario);
+}
+
+form input[type="checkbox"] + label {
+   flex: 1 1 0;
+   min-width: 0;
+}
+
+form input[type="checkbox"] ~ a {
+   flex: 0 0 100%;
+   padding-left: calc(1.5rem + var(--e2));
+}
 
 /* ---------------------------------------------------------------------
    6. Estados
