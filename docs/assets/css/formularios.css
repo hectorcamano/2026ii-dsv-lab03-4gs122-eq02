@@ -158,7 +158,10 @@ form input[type="checkbox"] ~ a {
       campo o intenta enviar: no marca en rojo un formulario recién
       abierto. El borde más grueso no depende solo del color.
    --------------------------------------------------------------------- */
-
+input:user-invalid,
+textarea:user-invalid {
+   border: 2px solid var(--error);   
+}
 
 /* ---------------------------------------------------------------------
    7. Botones
