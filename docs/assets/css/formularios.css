@@ -44,7 +44,20 @@ form p[id^="ayuda"] {
 /* ---------------------------------------------------------------------
    2. Campos de texto, fecha y área de texto
    --------------------------------------------------------------------- */
+form input:not([type="radio"], [type="checkbox"]),
+form textarea {
+   width: 100%;
+   max-width: 32rem;
+   min-height: 2.75rem;             
+   padding: var(--e1) var(--e2);
+   font: inherit;
+   color: var(--tinta);
+   background-color: var(--fondo);
+   border: 1px solid var(--texto-suave);   
+   border-radius: calc(var(--radio) / 2);
+}
 
+form textarea { min-height: 6rem; }
 
 /* ---------------------------------------------------------------------
    3. Dos columnas desde 48em
