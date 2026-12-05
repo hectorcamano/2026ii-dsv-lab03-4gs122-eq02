@@ -166,4 +166,29 @@ textarea:user-invalid {
 /* ---------------------------------------------------------------------
    7. Botones
    --------------------------------------------------------------------- */
+form > p:has(> button) {
+   display: flex;
+   flex-wrap: wrap;
+   gap: var(--e2);
+}
 
+form button {
+   min-height: 2.75rem;             
+   min-width: 2.75rem;
+   padding: var(--e1) var(--e3);
+   font: inherit;
+   font-weight: 700;
+   border: 2px solid var(--primario);
+   border-radius: calc(var(--radio) / 2);
+   cursor: pointer;
+}
+
+form button[type="submit"] {
+   color: var(--superficie);
+   background-color: var(--primario);
+}
+
+form button[type="reset"] {
+   color: var(--primario);
+   background-color: transparent;
+}
