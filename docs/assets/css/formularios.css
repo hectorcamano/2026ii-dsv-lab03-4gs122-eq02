@@ -17,7 +17,29 @@
       Cada fieldset es una tarjeta y una cuadrícula de una columna; gap
       separa los controles sin márgenes en cada uno.
    --------------------------------------------------------------------- */
+form > fieldset {
+   display: grid;
+   grid-template-columns: minmax(0, 1fr);
+   gap: var(--e2);
+   min-width: 0;
+   margin: 0 0 var(--e4);
+   padding: var(--e3);
+   background-color: var(--superficie);
+   border: 1px solid var(--texto-suave);
+   border-radius: var(--radio);
+}
 
+legend {
+   font-family: var(--fuente-titulos);
+   font-size: 1.25rem;
+   color: var(--tinta);
+}
+
+form p[id^="ayuda"] {
+   margin: 0;
+   font-size: 0.9375rem;
+   color: var(--texto-suave);
+}
 
 /* ---------------------------------------------------------------------
    2. Campos de texto, fecha y área de texto
