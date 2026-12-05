@@ -64,7 +64,20 @@ form textarea { min-height: 6rem; }
       Etiquetas en la primera columna; campos y ayudas en la segunda.
       El grupo de ejemplares y las casillas ocupan la fila completa.
    --------------------------------------------------------------------- */
+@media (width >= 48em) {
+   form > fieldset {
+      grid-template-columns: 13rem minmax(0, 1fr);
+      column-gap: var(--e3);
+   }
 
+   form > fieldset > p:has(> label:first-child) { display: contents; }
+   form > fieldset > p > label { grid-column: 1; }
+   form > fieldset > p > input,
+   form > fieldset > p > textarea,
+   form p[id^="ayuda"] { grid-column: 2; }
+   form > fieldset > fieldset,
+   form > fieldset > p:has(> input[type="checkbox"]) { grid-column: 1 / -1; }
+}
 
 /* ---------------------------------------------------------------------
    4. Grupo de ejemplares
